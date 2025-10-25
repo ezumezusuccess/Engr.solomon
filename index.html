@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chisomerc Global Services Ltd. | Engr. Solomon Ezumezu</title>
+  <style>
+    /* Reset and Base Styles */
+    * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      background-color: #f8fafc;
+      color: #222;
+    }
+
+    /* Header/Masthead Styling */
+    header {
+      background: linear-gradient(135deg, #004aad, #0078ff);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1em;
+      font-weight: 300;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background: #002b66;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-weight: bold;
+      text-transform: uppercase;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #0059d1;
+    }
+
+    /* General Section Styling */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #004aad;
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2.2em;
+      text-transform: uppercase;
+      border-bottom: 3px solid #0078ff;
+      display: inline-block;
+      padding-bottom: 5px;
+      letter-spacing: 0.5px;
+    }
+
+    section p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #0078ff, #00a8e8);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      border-radius: 10px;
+      margin: 20px auto;
+    }
+
+    .hero h1 {
+      font-size: 3em; /* Made headline bigger for impact */
+      margin-bottom: 15px;
+      font-weight: 700;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    }
+
+    .hero p {
+      font-size: 1.3em; /* Made text more prominent */
+      margin: 0 auto 30px;
+      max-width: 800px;
+    }
+
+    /* Services Grid */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1); /* Enhanced shadow */
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px); /* More pronounced hover effect */
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      color: #004aad;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #e0e0e0;
+      padding-bottom: 5px;
+    }
+    
+    /* Call to Action Section (New) */
+    .cta-section {
+        text-align: center;
+        background-color: #e6f0ff; /* Light blue background */
+        padding: 50px 20px;
+        border-radius: 10px;
+        margin-top: 40px;
+    }
+
+    .cta-section h2 {
+        color: #004aad;
+        font-size: 1.8em;
+        margin-bottom: 15px;
+    }
+    
+    .cta-button {
+        background: #ff5722; /* Vibrant orange button */
+        color: white;
+        text-decoration: none;
+        padding: 15px 30px;
+        border-radius: 50px;
+        font-size: 1.1em;
+        font-weight: bold;
+        transition: background 0.3s, transform 0.3s;
+        display: inline-block;
+        margin-top: 15px;
+    }
+    
+    .cta-button:hover {
+        background: #e64a19;
+        transform: scale(1.05);
+    }
+
+
+    /* Form Styling */
+    form {
+      max-width: 600px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+
+    form button {
+      background: #004aad;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+
+    form button:hover {
+      background: #0066cc;
+    }
+
+    /* Footer */
+    footer {
+      background: #002b66;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+    }
+
+    /* Floating WhatsApp Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25d366;
+      color: #fff;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 3px #999;
+      z-index: 1000;
+      line-height: 60px; /* Vertically center the emoji */
+      text-decoration: none;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1ebe5d;
+      transform: scale(1.1);
+      transition: 0.3s;
+    }
+    
+    /* Media Queries */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2em; }
+      .hero h1 { font-size: 2.2em; }
+      .hero p { font-size: 1.1em; }
+      nav a { padding: 10px 15px; }
+      .whatsapp-float { width: 50px; height: 50px; font-size: 24px; line-height: 50px;}
+    }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <h1>CHISOMERC GLOBAL SERVICES LTD.</h1>
+    <p>Led by **Engr. Solomon Ezumezu** — **Delivering Structural Integrity and Visionary Solutions**</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#expertise">Engr. Ezumezu</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Engineering Excellence that Defines Tomorrow.</h1>
+    <p>
+      As a foremost name in construction, civil engineering, and property consultancy, we don't just build structures—we engineer **lasting value** and **innovative solutions** with precision, integrity, and world-class quality craftsmanship.
+    </p>
+    <a href="#contact" class="cta-button">Engage Our Expertise Today</a>
+  </section>
+  
+  <section id="expertise">
+    <h2>The Visionary: Engr. Solomon Ezumezu</h2>
+    <p>
+      The success of **Chisomerc Global Services Ltd.** is anchored in the **visionary leadership** and **technical mastery** of **Engr. Solomon Ezumezu**, our esteemed Project Director. A seasoned professional in civil and structural engineering, Engr. Ezumezu brings a **decade-spanning track record** of successful project delivery across residential, commercial, and industrial sectors.
+    </p>
+    <p>
+      His commitment is not merely to construction but to **project performance**, ensuring every structure meets and exceeds **global safety and quality standards**. Engr. Ezumezu leads with an ethos of **meticulous planning, sustainable execution, and client-centric solutions**, positioning the firm as a trusted partner for complex engineering challenges. By blending **innovative technology** with **uncompromising integrity**, he ensures that every project under his supervision is a testament to durability and distinction.
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>About Chisomerc Global Services Ltd.</h2>
+    <p>
+      **Chisomerc Global Services Ltd.** is a registered and highly reputable Nigerian engineering and construction firm, strategically situated at 9, J.K. Ezra Street, Ijalye – Ojokoro, Lagos. Our core mission is to **transform blueprints into tangible realities** that are both functional and enduring.
+    </p>
+    <p>
+      We specialize in a comprehensive range of services, leveraging an integrated team of **experienced engineers, architects, and specialized project managers**. This collaborative approach ensures **seamless execution** from the initial conceptualization phase through to final commissioning. We are dedicated to providing our clients with solutions that are **cost-effective, time-efficient, and structurally sound**.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Core Professional Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Building & Civil Engineering Construction</h3>
+        <p>
+          We execute complex structural projects, including residential high-rises and commercial complexes. Our methods prioritize **sustainable engineering** and the use of **certified, high-grade materials** to guarantee unmatched structural longevity.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Advanced Project Management</h3>
+        <p>
+          We provide end-to-end project oversight. Our expertise lies in **risk mitigation, resource optimization, and rigorous timeline adherence**, ensuring projects are delivered on specification, on budget, and on schedule, every time.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Water Feature Design & Installation</h3>
+        <p>
+          Specialized services for bespoke swimming pool and water fountain installations. We design aesthetically stunning and technologically advanced water features for exclusive private and commercial properties.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Signature Interior Finishing</h3>
+        <p>
+          We transform interior spaces into sophisticated, modern environments. Our service integrates architectural vision with detailed finishing to enhance functionality and create an executive ambiance.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Strategic Property Consultancy</h3>
+        <p>
+          Gain a competitive edge with our expert advisory services on property development, real estate investment, and market valuation. We equip you to make **strategic, profitable decisions**.
+        </p>
+      </div>
+    </div>
+  </section>
+  
+  <section class="cta-section">
+    <h2>Ready to Elevate Your Next Project?</h2>
+    <p>
+      Partner with **Engr. Solomon Ezumezu** and his team for a commitment to **quality, transparency, and timely delivery**. Contact us now to discuss your requirements.
+    </p>
+    <a href="#contact" class="cta-button">Consult Our Team Today!</a>
+  </section>
+
+
+  <section id="contact">
+    <h2>Connect With Our Team</h2>
+    <p style="text-align:center;">
+      **Corporate Office:** 9, J.K. Ezra Street, Ijalye – Ojokoro, Lagos, Nigeria.<br>
+      **Engr. Ezumezu's Direct Line:** <a href="tel:+2348033330608">0803 333 0608</a> | **Office:** <a href="tel:+2348059590001">0805 959 0001</a><br>
+      **Professional Email:** chisomercglobalservices@gmail.com (Please replace with your actual professional email address)
+    </p>
+
+    <form action="https://formspree.io/f/xayrrwql" method="POST">
+      <input type="text" name="name" placeholder="Your Name/Company Name" required>
+      <input type="email" name="email" placeholder="Your Professional Email" required>
+      <input type="text" name="subject" placeholder="Project Type or Inquiry Subject" required>
+      <textarea name="message" rows="6" placeholder="Tell us about your project requirements or job opportunity..." required></textarea>
+      <button type="submit">Submit Inquiry & Request Consultation</button>
+    </form>
+  </section>
+
+  <a href="https://wa.me/2348033330608" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    💬
+  </a>
+
+  <footer>
+    © 2025 Chisomerc Global Services Ltd. | Project Director: **Engr. Solomon Ezumezu** <br>
+    9, J.K. Ezra Street, Lagos, Nigeria | Contact: 0803 333 0608
+  </footer>
+
+</body>
+</html>
